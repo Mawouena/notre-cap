@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NOTRE CAP</title>
+<meta name="description" content="Notre Cap : planifier ensemble notre vie, notre année et celles qui suivent.">
+<meta name="theme-color" content="#173B57">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Notre Cap">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="lock" class="lock"></div>
+
+<div id="app" hidden>
+  <header class="top">
+    <button id="menu" class="icon" aria-label="Ouvrir le menu">☰</button>
+    <a class="brand" href="#/accueil">NOTRE CAP</a>
+    <button id="yearbtn" class="chip-btn" title="Années et archives">Année <span id="year"></span></button>
+    <button id="sync" class="sync off" title="Synchronisation">Local</button>
+    <span class="who" id="who"></span>
+    <button id="lockbtn" class="icon" aria-label="Verrouiller">🔒</button>
+  </header>
+  <div id="archbar" class="archbar" hidden>Cette année est archivée : vous pouvez la consulter ; rien n’est écrasé.</div>
+  <div id="drawer" class="drawer"><nav id="nav" aria-label="Modules"></nav></div>
+  <main id="main" tabindex="-1"></main>
+  <nav id="tabbar" class="tabbar" aria-label="Accès rapide">
+    <a href="#/accueil">Accueil</a><a href="#/parcours">Parcours</a><a href="#/objectifs">Objectifs</a><a href="#/habitudes">Habitudes</a><a href="#/dashboard">Bord</a>
+  </nav>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<div id="print-root"></div>
+<noscript><p style="padding:2rem">NOTRE CAP a besoin de JavaScript pour fonctionner.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
